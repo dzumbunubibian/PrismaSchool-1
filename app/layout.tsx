@@ -1,17 +1,23 @@
-import type {Metadata} from 'next'
-import './global.css'
+import type { Metadata } from "next";
+import "./global.css";
+import Nav from "./components/Nav";
 
 export const metadata: Metadata = {
-    title: 'PrismaSchool',
-    description: 'student management practice',
+  title: "PrismaSchool",
+  description: "Students and teachers management",
 };
 
 export default function RootLayout({
-    children,
-}: Readonly<{ children: React.ReactNode; }>) {
-    return (
-        <html lang="en">
-        <body>{children}</body>
-        </html>
-    );
+  children,
+}: {
+  children: React.ReactNode;
+}) {
+  return (
+    <html lang="en">
+      <body>
+        <Nav />
+        {children}
+      </body>
+    </html>
+  );
 }
