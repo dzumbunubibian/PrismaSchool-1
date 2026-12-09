@@ -1,0 +1,20 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+/// We could not retrieve columns for the underlying table. Either it has none or you are missing rights to see them. Please check your privileges.
+// model attendance {
+// }
+
+model students {
+  student_id Int     @id
+  first_name String? @db.VarChar(50)
+  surname    String? @db.VarChar(50)
+  age        Int?
+  email      String? @db.VarChar(100)
+}
