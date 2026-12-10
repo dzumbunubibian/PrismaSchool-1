@@ -3,7 +3,7 @@ import "./global.css";
 import Nav from "./components/Nav";
 
 export const metadata: Metadata = {
-  title: "PrismaSchool",
+  title: "bibian-school-management",
   description: "Students and teachers management",
 };
 

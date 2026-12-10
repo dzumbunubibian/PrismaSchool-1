@@ -15,7 +15,7 @@ export default function Nav() {
   return (
     <nav className="border-b border-slate-200 bg-white">
       <div className="mx-auto flex max-w-5xl items-center justify-between px-4 py-3">
-        <span className="text-lg font-bold text-indigo-600">PrismaSchool</span>
+        <span className="text-lg font-bold text-indigo-600">bibian-school</span>
         <div className="flex gap-2">
           {links.map((link) => {
             const active = pathname.startsWith(link.href);
